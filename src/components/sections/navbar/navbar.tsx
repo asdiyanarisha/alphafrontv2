@@ -18,11 +18,6 @@ const datas: {title: string, id: number, route: string}[] = [
     },
     {
         id: 1,
-        title: "Blogs",
-        route: "/blogs"
-    },
-    {
-        id: 2,
         title: "Projects",
         route: "/projects"
     }

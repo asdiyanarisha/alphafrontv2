@@ -1,16 +1,27 @@
-## Aplhafront v2 Build with nextjs & react
+## Alphafront v2
 
-please be preparing `.env` file first from `.env.example`
+Personal site and portfolio, built with Next.js and React. The build is a static
+export, so it needs no Node server and no `.env` file.
 
+Design reference: [DESIGN.md](DESIGN.md)
 
-### how to build docker
-```
-docker build --no-cache -t personal-fe:0.0.1 -f Dockerfile .
-```
-
-### how to run Docker
+### Development
 
 ```
-docker run --env-file .env --network personal-proj_default -p 5000:3000 --name personal-fe personal-fe:0.0.1
+npm install
+npm run dev
+```
 
+### Build
+
+```
+npm run build     # writes the site to out/
+npm run preview   # serves out/ locally
+```
+
+### Docker
+
+```
+docker build -t personal-fe:0.1.0 .
+docker run -p 5000:3000 --name personal-fe personal-fe:0.1.0
 ```
