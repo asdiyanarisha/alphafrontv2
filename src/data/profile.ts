@@ -15,6 +15,8 @@ export interface TimelineEntry {
     period: string;
     title: string;
     description: string;
+    /** Link the project names in the description. */
+    linkProjects?: boolean;
 }
 
 export const timeline: TimelineEntry[] = [
@@ -27,6 +29,7 @@ export const timeline: TimelineEntry[] = [
         period: "2022 to 2026",
         title: "Backend in Go",
         description: "Virtual debit cards at Komcards, and a queue at Komship that went from 10,000 to 100,000 transactions a day.",
+        linkProjects: true,
     },
     {
         period: "2026 to now",
