@@ -1,5 +1,4 @@
-// TODO: replace with the real domain before release. Link previews need it.
-export const siteUrl = "http://localhost:3000";
+export const siteUrl = "https://risharifi.my.id";
 
 export const profile = {
     name: "Risha Asdiyana Rifi",
