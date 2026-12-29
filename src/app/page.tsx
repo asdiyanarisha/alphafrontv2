@@ -7,6 +7,14 @@ import TextLink from "@/components/text-link";
 import { experience } from "@/data/experience";
 import { education, profile, skillGroups, timeline } from "@/data/profile";
 import { featuredProjects } from "@/data/projects";
+import { pageMetadata } from "@/lib/metadata";
+
+export const metadata = pageMetadata({
+    description: `${profile.role}. ${profile.summary}`,
+    path: "/",
+    image: "home.png",
+    imageAlt: `Portrait of ${profile.name}, ${profile.role.toLowerCase()}`,
+});
 
 const withProjectLinks = (text: string) => {
     const names = featuredProjects.map(({ name }) => name).join("|");

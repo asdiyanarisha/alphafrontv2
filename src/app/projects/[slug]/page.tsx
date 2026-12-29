@@ -6,6 +6,7 @@ import SiteShell from "@/components/site-shell";
 import TechList from "@/components/tech-list";
 import TextLink from "@/components/text-link";
 import { featuredProjects } from "@/data/projects";
+import { pageMetadata } from "@/lib/metadata";
 
 interface Props {
     params: Promise<{ slug: string }>;
@@ -24,7 +25,13 @@ const findIndex = async (params: Props["params"]) => {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const project = featuredProjects[await findIndex(params)];
-    return { title: project.name, description: project.intro };
+    return pageMetadata({
+        title: project.name,
+        description: project.intro,
+        path: `/projects/${project.slug}`,
+        image: `${project.slug}.png`,
+        imageAlt: `${project.name}, a project by Risha Asdiyana Rifi`,
+    });
 }
 
 export default async function ProjectDetail({ params }: Props) {

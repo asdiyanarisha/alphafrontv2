@@ -147,6 +147,7 @@ Gerak hanya sebagai jawaban atas tindakan pengunjung: gulir halus dari menu dan 
 ## Aset
 
 - `public/avatar.svg`: gambar ulang vektor dari avatar asli 288×288px, tajam di semua ukuran. Latarnya sama dengan `plum`.
+- `public/og/*.png`: gambar pratinjau link, 1200×630px, satu per halaman (nama file project = slug). Teksnya menyatu di gambar, jadi buat ulang jika nama, peran, atau judul berubah.
 - Ilustrasi Komcards dan Komship: potongan dari gambar yang sudah ada di project.
 
 ## Jangan dipakai

@@ -1,13 +1,19 @@
-import type { Metadata } from "next";
 import ProjectRow from "@/components/project-row";
 import { DatedItem } from "@/components/rows";
 import SiteShell from "@/components/site-shell";
 import TechList from "@/components/tech-list";
 import { featuredProjects, otherProjects } from "@/data/projects";
+import { pageMetadata } from "@/lib/metadata";
 
 const intro = "Work from 2016 to today, in payments, logistics, ERP and data.";
 
-export const metadata: Metadata = { title: "Projects", description: intro };
+export const metadata = pageMetadata({
+    title: "Projects",
+    description: intro,
+    path: "/projects",
+    image: "projects.png",
+    imageAlt: "Projects by Risha Asdiyana Rifi",
+});
 
 export default function Projects() {
     return (
